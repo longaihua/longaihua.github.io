@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="龙冠男 — 自媒体创作者个人网站，专注内容创作、品牌策划与社交媒体运营">
+  <title>龙冠男 | 自媒体创作者</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome 图标（国内 CDN） -->
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- 字体：优先系统字体，确保国内快速加载 -->
+  <style>
+    @import url('https://fonts.googleapis.cn/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Poppins:wght@400;600;700;800;900&display=swap');
+  </style>
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">☀️</span>
+        龙冠男
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">首页</a></li>
+        <li><a href="#about" class="nav-link">关于我</a></li>
+        <li><a href="#services" class="nav-link">服务</a></li>
+        <li><a href="#portfolio" class="nav-link">作品</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== Hero 区 ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">👋 你好，我是</p>
+      <h1 class="hero-title">龙冠男</h1>
+      <div class="hero-typing">
+        <span class="typing-static">我是一名</span>
+        <span class="typing-dynamic" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-desc">用创意点燃品牌，用内容连接世界。<br>专注自媒体内容创作，让每一个故事都闪闪发光 ✨</p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn btn-primary">
+          <i class="fas fa-eye"></i> 查看作品
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> 联系我
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>向下滚动</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ========== 关于我 ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">ABOUT</span>
+        <h2 class="section-title">关于 <span class="highlight">我</span></h2>
+        <p class="section-subtitle">一个热爱创作、追求极致的内容匠人</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image fade-in">
+          <div class="avatar-placeholder">
+            <i class="fas fa-user-astronaut"></i>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-target="50">0</span><span>+</span>
+              <span class="stat-label">合作品牌</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="500">0</span><span>+</span>
+              <span class="stat-label">发布作品</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="1000">0</span><span>w+</span>
+              <span class="stat-label">总阅读量</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text fade-in">
+          <h3>用内容创造价值</h3>
+          <p>
+            深耕自媒体行业多年，从最初的图文创作到如今的短视频、直播、品牌策划全链路覆盖。
+            我相信<strong>好的内容自带光芒</strong>——只要找对角度，每个品牌都能讲出动人的故事。
+          </p>
+          <p>
+            擅长内容策划、视频剪辑、社交媒体运营与数据分析，
+            服务过 50+ 品牌，累计产出 500+ 作品，全网总阅读量突破千万。
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">内容策划</span>
+            <span class="skill-tag">视频剪辑</span>
+            <span class="skill-tag">品牌运营</span>
+            <span class="skill-tag">SEO优化</span>
+            <span class="skill-tag">数据分析</span>
+            <span class="skill-tag">直播运营</span>
+            <span class="skill-tag">小红书种草</span>
+            <span class="skill-tag">抖音脚本</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 服务项目 ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">SERVICES</span>
+        <h2 class="section-title">我的 <span class="highlight">服务</span></h2>
+        <p class="section-subtitle">一站式自媒体解决方案</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>内容策划</h3>
+          <p>从选题到脚本，从文案到视觉，为你打造高传播力的爆款内容。精准定位受众，让每一次发声都掷地有声。</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> 热点追踪与选题策划</li>
+            <li><i class="fas fa-check"></i> 文案撰写与脚本创作</li>
+            <li><i class="fas fa-check"></i> 视觉风格设计</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3>视频制作</h3>
+          <p>专业级短视频与长视频制作，从拍摄到后期，一站式搞定。让你的内容在信息流中脱颖而出。</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> 短视频拍摄与剪辑</li>
+            <li><i class="fas fa-check"></i> 动画特效与字幕</li>
+            <li><i class="fas fa-check"></i> 多平台格式适配</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>社交媒体运营</h3>
+          <p>全平台账号管理与增长策略，数据驱动运营决策，让你的粉丝量和互动率持续攀升。</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> 多平台账号矩阵管理</li>
+            <li><i class="fas fa-check"></i> 粉丝增长与互动策略</li>
+            <li><i class="fas fa-check"></i> 数据分析与优化报告</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <i class="fas fa-bullhorn"></i>
+          </div>
+          <h3>品牌推广</h3>
+          <p>为品牌量身定制自媒体营销方案，从策略到执行，让品牌故事被更多人看见和记住。</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> 品牌定位与故事策划</li>
+            <li><i class="fas fa-check"></i> KOL/KOC 合作对接</li>
+            <li><i class="fas fa-check"></i> 营销活动策划执行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 作品展示 ========== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">PORTFOLIO</span>
+        <h2 class="section-title">精选 <span class="highlight">作品</span></h2>
+        <p class="section-subtitle">点击筛选，查看不同领域的创作</p>
+      </div>
+      <div class="portfolio-filters fade-in">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="video">视频创作</button>
+        <button class="filter-btn" data-filter="article">图文内容</button>
+        <button class="filter-btn" data-filter="brand">品牌合作</button>
+        <button class="filter-btn" data-filter="live">直播运营</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item fade-in" data-category="video">
+          <div class="portfolio-card">
+            <div class="portfolio-img video-img-1">
+              <i class="fas fa-play-circle"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">视频创作</span>
+              <h4>品牌故事短片系列</h4>
+              <p>为某新消费品牌打造的品牌故事三部曲，全网播放量 500w+</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-in" data-category="article">
+          <div class="portfolio-card">
+            <div class="portfolio-img article-img-1">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">图文内容</span>
+              <h4>小红书爆款种草笔记</h4>
+              <p>美妆类爆文 10w+ 阅读，单篇带货转化率超行业均值 3 倍</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-in" data-category="brand">
+          <div class="portfolio-card">
+            <div class="portfolio-img brand-img-1">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">品牌合作</span>
+              <h4>年度社交媒体全案</h4>
+              <p>为知名消费品牌提供全年社媒内容规划与执行</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-in" data-category="video">
+          <div class="portfolio-card">
+            <div class="portfolio-img video-img-2">
+              <i class="fas fa-play-circle"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">视频创作</span>
+              <h4>抖音信息流广告</h4>
+              <p>高转化信息流广告素材，ROI 提升 200%+</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-in" data-category="live">
+          <div class="portfolio-card">
+            <div class="portfolio-img live-img-1">
+              <i class="fas fa-broadcast-tower"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">直播运营</span>
+              <h4>品牌新品发布会直播</h4>
+              <p>策划并执行多场品牌直播，场均观看 50w+</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-in" data-category="article">
+          <div class="portfolio-card">
+            <div class="portfolio-img article-img-2">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">图文内容</span>
+              <h4>公众号深度长文</h4>
+              <p>行业洞察类深度长文，多篇获行业大号转载</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 合作品牌展示条 ========== -->
+  <section class="brands section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">PARTNERS</span>
+        <h2 class="section-title">合作 <span class="highlight">品牌</span></h2>
+      </div>
+      <div class="brands-scroll fade-in">
+        <div class="brands-track">
+          <div class="brand-item"><i class="fab fa-apple"></i><span>Apple</span></div>
+          <div class="brand-item"><i class="fab fa-google"></i><span>Google</span></div>
+          <div class="brand-item"><i class="fas fa-camera"></i><span>Canon</span></div>
+          <div class="brand-item"><i class="fas fa-mobile-alt"></i><span>华为</span></div>
+          <div class="brand-item"><i class="fas fa-wine-glass-alt"></i><span>茅台</span></div>
+          <div class="brand-item"><i class="fas fa-tshirt"></i><span>Nike</span></div>
+          <div class="brand-item"><i class="fas fa-coffee"></i><span>星巴克</span></div>
+          <div class="brand-item"><i class="fas fa-car"></i><span>Tesla</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 联系方式 ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">CONTACT</span>
+        <h2 class="section-title">联系 <span class="highlight">我</span></h2>
+        <p class="section-subtitle">有创意想法？一起聊聊吧 ☀️</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <h3>期待与你合作</h3>
+          <p>无论你是品牌方、创业者，还是有创意想法的同路人，都欢迎随时联系。让我们一起创造有温度、有力量的内容。</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>邮箱</strong>
+                <span>hello@longguannan.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>坐标</strong>
+                <span>中国 · 上海</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>响应时间</strong>
+                <span>工作日 24 小时内回复</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" title="微信"><i class="fab fa-weixin"></i></a>
+            <a href="#" class="social-link" title="微博"><i class="fab fa-weibo"></i></a>
+            <a href="#" class="social-link" title="小红书"><i class="fas fa-book-open"></i></a>
+            <a href="#" class="social-link" title="抖音"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-link" title="B站"><i class="fab fa-bilibili"></i></a>
+          </div>
+        </div>
+        <form class="contact-form fade-in" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="你的名字" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="你的邮箱" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="说说你的想法..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> 发送消息
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">☀️</span>
+          <span>龙冠男</span>
+        </div>
+        <p class="footer-tagline">用创意点燃品牌，用内容连接世界 ✨</p>
+        <div class="footer-links">
+          <a href="#hero">首页</a>
+          <a href="#about">关于我</a>
+          <a href="#services">服务</a>
+          <a href="#portfolio">作品</a>
+          <a href="#contact">联系</a>
+        </div>
+        <p class="copyright">&copy; 2026 龙冠男. Made with ☀️ and passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
